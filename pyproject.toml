@@ -1,0 +1,22 @@
+[project]
+name = "comfyui-sefiimage"
+description = "ComfyUI nodes for SeFi-Image (Semantic-First Diffusion) text-to-image."
+version = "0.1.0"
+license = { text = "MIT" }
+dependencies = [
+    "diffusers",
+    "transformers",
+    "accelerate",
+    "safetensors",
+    "huggingface_hub",
+    "omegaconf",
+    "pillow",
+]
+
+[project.urls]
+Repository = "https://github.com/AMXELA-Official/ComfyUI-SeFiImage"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-SeFiImage"
+Icon = ""

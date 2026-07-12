@@ -1,0 +1,7 @@
+diffusers
+transformers
+accelerate
+safetensors
+huggingface_hub
+omegaconf
+pillow
